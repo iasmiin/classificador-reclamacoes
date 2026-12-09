@@ -18,3 +18,7 @@ Thumbs.db
 # amostras e rótulos são versionados
 !data/amostras/
 !data/amostras/*.csv
+
+# planilhas de trabalho da rotulagem (o resultado vai para data/rotulos/)
+rotulagem/
+*.xlsx
