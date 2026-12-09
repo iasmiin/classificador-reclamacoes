@@ -1,0 +1,16 @@
+# dados (baixados do Kaggle, ver README)
+data/raw/
+*.csv
+!data/rotulos/*.csv
+
+# ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# sistema
+.DS_Store
+Thumbs.db

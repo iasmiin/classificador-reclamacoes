@@ -1,0 +1,5 @@
+# etapa 1: dados
+pandas==2.3.3
+matplotlib==3.10.9
+notebook==7.6.6
+ipykernel==7.3.0
