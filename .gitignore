@@ -14,3 +14,7 @@ __pycache__/
 # sistema
 .DS_Store
 Thumbs.db
+
+# amostras e rótulos são versionados
+!data/amostras/
+!data/amostras/*.csv

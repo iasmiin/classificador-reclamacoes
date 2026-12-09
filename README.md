@@ -14,9 +14,9 @@ Plano completo e explicações: [iasmiin.github.io/classificador](https://iasmii
 
 ## Status
 
-**Etapa 1 de 4: Dados** (em andamento)
+**Etapa 2 de 4: Rótulos** (em andamento)
 
-- [ ] 1. Dados: baixar e explorar as avaliações
+- [x] 1. Dados: baixar e explorar as avaliações ([exploração](notebooks/01_exploracao.ipynb), [leitura das reclamações](notebooks/02_leitura_reclamacoes.ipynb))
 - [ ] 2. Rótulos: definir categorias e rotular 400 avaliações
 - [ ] 3. Modelos: treinar e testar as três abordagens
 - [ ] 4. Conclusão: comparar, analisar os erros e publicar
@@ -45,5 +45,6 @@ jupyter notebook
 
 ```
 data/raw/        dados originais (não versionados)
+data/amostras/   ids das amostras usadas nas análises
 notebooks/       análises, uma por etapa
 ```
